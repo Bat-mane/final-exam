@@ -1,0 +1,36 @@
+nav ul {
+  list-style:armenian
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration:aqua
+  font-weight: bold;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
+
+#register-btn {
+  padding: 0.5rem 1rem;
+  border:0cap
+  cursor: pointer;
+  transition: transform 0.2s ease; 
+}
+
+#register-btn:hover {
+  transform: scale(1.05);
+}
